@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Hedayaa Alzwawy | Skincare</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">H</div>
+      <div class="brand-text">
+        <strong id="t-name">Dr. Hedayaa Alzwawy</strong>
+        <span id="t-tagline">Healthy skin from your home</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn ghost" id="langBtn" type="button">عربي</button>
+      <a class="btn" href="#contact" id="t-cta">Book a consultation</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1 id="t-heroTitle">Healthy Skin from Your Home</h1>
+        <p class="sub" id="t-heroDesc">
+          Simple routines, safe ingredients, and clear guidance for glowing skin.
+        </p>
+
+        <div class="pill-row">
+          <span class="pill" id="t-pill1">Dermatology Tips</span>
+          <span class="pill" id="t-pill2">Skin Types</span>
+          <span class="pill" id="t-pill3">Home Routine</span>
+        </div>
+
+        <div class="hero-buttons">
+          <a class="btn" href="#tips" id="t-start">Start Here</a>
+          <a class="btn ghost" href="#types" id="t-learn">Learn Skin Types</a>
+        </div>
+      </div>
+
+      <!-- Replace image with your GF photo or a skincare illustration later -->
+      <div class="hero-card">
+        <div class="mock-img">
+          <div class="mock-badge" id="t-badge">Skincare Guide</div>
+          <div class="mock-face"></div>
+          <div class="mock-icons">
+            <div class="ic">🧴</div>
+            <div class="ic">🍵</div>
+            <div class="ic">🧼</div>
+          </div>
+        </div>
+        <p class="note" id="t-note">A simple routine beats expensive products.</p>
+      </div>
+    </section>
+
+    <!-- Tips -->
+    <section class="section" id="tips">
+      <div class="section-head">
+        <h2 id="t-tipsTitle">Daily Routine Tips</h2>
+        <p id="t-tipsDesc">Small steps that make a big difference.</p>
+      </div>
+
+      <div class="grid3">
+        <article class="card">
+          <h3 id="t-tip1Title">Cleanse gently</h3>
+          <p id="t-tip1Desc">Use a mild cleanser morning and night. Avoid harsh scrubs.</p>
+        </article>
+        <article class="card">
+          <h3 id="t-tip2Title">Moisturize daily</h3>
+          <p id="t-tip2Desc">Choose a moisturizer that matches your skin type.</p>
+        </article>
+        <article class="card">
+          <h3 id="t-tip3Title">Sunscreen is essential</h3>
+          <p id="t-tip3Desc">SPF 30+ every day, even when it’s cloudy.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skin Types -->
+    <section class="section alt" id="types">
+      <div class="section-head">
+        <h2 id="t-typesTitle">Know Your Skin Type</h2>
+        <p id="t-typesDesc">Pick products based on your skin, not trends.</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h3 id="t-typeListTitle">Common Types</h3>
+          <ul class="list">
+            <li id="t-type1">Oily skin</li>
+            <li id="t-type2">Dry skin</li>
+            <li id="t-type3">Combination skin</li>
+            <li id="t-type4">Sensitive skin</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 id="t-typeGuideTitle">Quick Self-Check</h3>
+          <p id="t-typeGuideDesc">
+            After washing, wait 1 hour with no products.
+            If you shine → oily. Tightness → dry. T-zone shine only → combination.
+            Burning/redness easily → sensitive.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="section-head">
+        <h2 id="t-servicesTitle">What Dr. Hedayaa Can Help With</h2>
+        <p id="t-servicesDesc">Educational skincare and routine planning.</p>
+      </div>
+
+      <div class="grid3">
+        <article class="card">
+          <h3 id="t-s1">Routine building</h3>
+          <p id="t-s1d">Morning & night plan for your skin type.</p>
+        </article>
+        <article class="card">
+          <h3 id="t-s2">Product guidance</h3>
+          <p id="t-s2d">How to choose safe ingredients and avoid irritation.</p>
+        </article>
+        <article class="card">
+          <h3 id="t-s3">Skin education</h3>
+          <p id="t-s3d">Clear explanations: acne, dryness, hyperpigmentation basics.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section alt" id="contact">
+      <div class="section-head">
+        <h2 id="t-contactTitle">Contact</h2>
+        <p id="t-contactDesc">Send a message to book or ask a question.</p>
+      </div>
+
+      <div class="contact-wrap">
+        <form class="card form" onsubmit="return false;">
+          <label>
+            <span id="t-formName">Name</span>
+            <input type="text" placeholder="Your name" id="nameInput" />
+          </label>
+
+          <label>
+            <span id="t-formMsg">Message</span>
+            <textarea rows="4" placeholder="Write your message..." id="msgInput"></textarea>
+          </label>
+
+          <button class="btn" id="t-formSend" type="button" onclick="fakeSend()">Send</button>
+          <p class="small" id="status"></p>
+        </form>
+
+        <div class="card contact-card">
+          <h3 id="t-socialTitle">Social</h3>
+          <p class="small" id="t-socialDesc">Add Instagram / WhatsApp links here.</p>
+
+          <div class="links">
+            <a href="#" class="link">Instagram</a>
+            <a href="#" class="link">WhatsApp</a>
+            <a href="#" class="link">Email</a>
+          </div>
+
+          <p class="small dim" id="t-footerNote">
+            © <span id="year"></span> Dr. Hedayaa Alzwawy
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
